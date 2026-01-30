@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Webpage</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .box {
+            background: white;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HTML -->
+    <div class="box">
+        <h2>Interactive Page</h2>
+
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <br>
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <p id="message"></p>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            let name = document.getElementById("username").value;
+
+            if (name === "") {
+                alert("Please enter your name!");
+            } else {
+                document.getElementById("message").innerHTML =
+                    "Hello " + name + "! Welcome 😊";
+
+                document.body.style.backgroundColor = "#d4edda";
+            }
+        }
+    </script>
+
+</body>
+</html>
